@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose*)",
+      "Bash(docker ps*)",
+      "Bash(docker logs*)",
+      "Bash(uvicorn*)",
+      "Bash(npm run*)",
+      "Bash(npm install*)",
+      "Bash(pip install*)",
+      "Bash(pip-compile*)",
+      "Bash(pytest*)",
+      "Bash(python -m pytest*)",
+      "Bash(python backend/app/main.py*)",
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)"
+    ],
+    "deny": []
+  }
+}
